@@ -2,7 +2,12 @@
 
 學生的性影像在校園流傳時，給學校輔導室老師看的行動指引。
 
-目前狀態：試讀版，尚未公開發布。
+## 🔗 網址
+
+開啟網址：https://stop-dsv-tw.github.io/school-next-step/
+
+<p align="center"><a href="https://stop-dsv-tw.github.io/school-next-step/"><img src="qrcode.png" width="240" alt="school-next-step QR code"></a></p>
+<p align="center">用手機掃描 QR code 即可開啟</p>
 
 ## 適用對象
 
@@ -10,7 +15,7 @@
 
 ## 使用方式
 
-直接用瀏覽器開啟 index.html，不需要安裝任何程式，離線也能使用（撥號與外部連結需要網路）。點 3 下就會看到清單：
+用手機掃描 QR code 或直接開啟網址即可，不需要安裝任何程式。也可以下載 index.html 離線使用（撥號與外部連結需要網路）。點 3 下就會看到清單：
 
 1. 選學段：國小、國中、高中職
 2. 選時間：今天剛知道、已經過了幾天
